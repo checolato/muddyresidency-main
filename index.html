@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Muddy Residency</title>
+
+  <!-- Important for responsive sizing on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- side labels (visible on large screens only) -->
+  <div class="side-label left">your studio assistant</div>
+  <div class="side-label right">glaze, ceramics, pottery</div>
+
+  <div class="page">
+    <header>
+      <div class="logo-mark">
+        <img src="assets/greenbowl.png" alt="Glaze Diary logo" />
+      </div>
+
+      <div class="brand-name">
+        <img src="assets/logo.png" alt="Muddy Residency title" />
+      </div>
+
+
+      <nav class="main-nav">
+      </nav>
+
+      <div class="announcement">
+        <div class="announcement-icon">i</div>
+        <div>2025.12.09 More tutorials are on its way. Stay tuned!</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid">
+        <!-- Tile 1 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/image 1.png" alt="glaze sample 1" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">青瓷 <貳></p>
+                <p class="glaze-info">
+                  Coming Soon
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Lab</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 2 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/pig.png" alt="ceramic pig" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">Piggy mosquito coil lamp</p>
+                <p class="glaze-info">
+                  Coming Soon
+                </p>
+                <p class="glaze-maker">Maker: Abby</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 3 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/image 3.png" alt="teapot" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">青瓷 <壹></p>
+                <p class="glaze-info">
+                  Coming Soon
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Lab</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 4 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/image 4.png" alt="pouring glaze" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">青瓷 <肆></p>
+                <p class="glaze-info">
+                  Coming Soon
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Lab</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 5 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/pinkbowl.png" alt="glaze texture" />
+            </div>
+
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">Speckled Field</p>
+                <p class="glaze-info">
+                  Prototype glaze used in the beginner bowl tutorial.
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Lab</p>
+
+                <!-- ⭐ NEW BUTTON ⭐ -->
+                <a href="tutorial.html" class="tutorial-btn">Start Tutorial!</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 6 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/image 2.png" alt="glaze tile" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">青瓷 <叁></p>
+                <p class="glaze-info">
+                  Coming Soon 
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Lab</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 7 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/whiteplate.png" alt="white plate" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">Soft White Plate</p>
+                <p class="glaze-info">
+                 Coming Soon 
+                </p>
+                <p class="glaze-maker">Maker: Chenchen Hsieh</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 8 -->
+        <div class="tile">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="assets/frogbowl.png" alt="frog bowl" />
+            </div>
+            <div class="card-back">
+              <div class="card-back-content">
+                <p class="glaze-name">Frog Bowl</p>
+                <p class="glaze-info">
+                  Coming Soon
+                </p>
+                <p class="glaze-maker">Maker: Glaze Diary Friend</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© glaze diary</footer>
+  </div>
+
+  <script>
+    // Flip tile on click (desktop + mobile)
+    document.querySelectorAll('.tile').forEach(tile => {
+      tile.addEventListener('click', () => {
+        tile.classList.toggle('flipped');
+      });
+    });
+  </script>
+</body>
+</html>
